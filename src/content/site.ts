@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: 'Trolley Dogs',
   tagline: "Book the trolley. Feed the crowd. Make the event memorable.",
-  description: "Northeast's largest food truck vendor. 4 trucks, thousands of events per year. All-beef hot dogs, catering, and public appearances across Greater Boston and New England since 1999.",
+  description: "Northeast's largest food truck vendor. 5 trucks, thousands of events per year. All-beef hot dogs, catering, and public appearances across Greater Boston and New England since 1999.",
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://trolleydogsft.com',
   phone: process.env.NEXT_PUBLIC_BUSINESS_PHONE || '781-888-2930',
   email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL || 'hello@trolleydogsft.com',
@@ -16,6 +16,7 @@ export const siteConfig = {
 }
 
 export const navLinks = [
+  { label: 'Westborough', href: '/westborough' },
   { label: 'Menu', href: '/menu' },
   { label: 'Events', href: '/events' },
   { label: 'Gallery', href: '/gallery' },
@@ -25,7 +26,7 @@ export const navLinks = [
 
 export const stats = [
   { value: '1999', label: 'Est.' },
-  { value: '4', label: 'Trucks' },
+  { value: '5', label: 'Trucks' },
   { value: '1,000s', label: 'Events Per Year' },
   { value: '#1', label: 'Northeast Food Truck Vendor' },
 ]
@@ -147,7 +148,7 @@ export const bookingEventTypes = [
 export const seo = {
   home: {
     title: "Trolley Dogs | Food Truck Catering — Boston & New England",
-    description: "Northeast's largest food truck vendor. All-beef hot dogs, full catering service, public events. 4 trucks, 1,000s of events since 1999. Book for your next event.",
+    description: "Northeast's largest food truck vendor. All-beef hot dogs, full catering service, public events. 5 trucks, 1,000s of events since 1999. Book for your next event.",
   },
   menu: {
     title: "Hot Dog Menu | Trolley Dogs Food Truck Catering Boston",
@@ -159,7 +160,7 @@ export const seo = {
   },
   about: {
     title: "About Trolley Dogs | Since 1999, Northeast's #1 Food Truck",
-    description: "Started in 1999 with a refurbished horse-drawn trolley replica. Now the northeast's largest food truck vendor with 4 trucks and thousands of events per year.",
+    description: "Started in 1999 with a refurbished horse-drawn trolley replica. Now the northeast's largest food truck vendor with 5 trucks and thousands of events per year.",
   },
   book: {
     title: "Book Trolley Dogs | Food Truck Catering Boston & New England",
@@ -168,6 +169,10 @@ export const seo = {
   gallery: {
     title: "Gallery | Trolley Dogs Events & Food Truck Photos",
     description: "Photos of Trolley Dogs food trucks, events, and catering setups across Greater Boston and New England. 25+ years of events — see the trolley in action.",
+  },
+  westborough: {
+    title: "Trolley Dogs Kitchen & Grill | Westborough, MA Restaurant",
+    description: "Now in Westborough: Trolley Dogs Kitchen & Grill at 72 East Main Street, Westborough, MA. Specialty Trolley Dogs, subs, sandwiches, fries and hand crafted beverages. Opening to the public early January 2027.",
   },
   contact: {
     title: "Contact Trolley Dogs | Greater Boston Food Truck Catering",
