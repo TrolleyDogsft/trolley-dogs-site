@@ -35,6 +35,20 @@ export default async function HomePage() {
           aria-hidden
         />
         <div className="relative z-10 max-w-[1280px] mx-auto w-full px-8 md:px-16 py-20">
+          <div style={{ background: 'rgba(28,15,8,0.82)', border: '2px solid var(--gold)', padding: '18px 22px', maxWidth: 620, marginBottom: 36 }}>
+            <div style={{ fontFamily: 'var(--font-head)', fontSize: '0.68rem', fontWeight: 700, letterSpacing: '0.25em', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 6 }}>
+              Our First Brick &amp; Mortar
+            </div>
+            <div style={{ fontFamily: 'var(--font-head)', fontSize: 'clamp(1.4rem, 3vw, 2rem)', fontWeight: 700, textTransform: 'uppercase', color: 'var(--cream)', lineHeight: 1.15 }}>
+              Now in <span style={{ whiteSpace: 'nowrap' }}>Westborough</span> — Opening January 2027
+            </div>
+            <p style={{ color: 'rgba(251,245,232,0.8)', fontSize: '0.95rem', marginTop: 8, marginBottom: 14 }}>
+              Trolley Dogs Kitchen &amp; Grill · 72 East Main Street, Westborough
+            </p>
+            <Link href="/westborough" style={{ background: 'var(--red)', color: 'var(--cream)', padding: '11px 24px', fontFamily: 'var(--font-head)', fontSize: '0.8rem', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', textDecoration: 'none', display: 'inline-block' }}>
+              Visit the Restaurant
+            </Link>
+          </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 20 }}>
             <span style={{ width: 32, height: 2, background: 'var(--red)', display: 'inline-block', flexShrink: 0 }} />
             <span style={{ fontFamily: 'var(--font-head)', fontSize: '0.7rem', fontWeight: 500, letterSpacing: '0.25em', textTransform: 'uppercase' as const, color: 'var(--gold)' }}>
@@ -53,7 +67,7 @@ export default async function HomePage() {
               textTransform: 'uppercase' as const,
             }}
           >
-            Food Truck Catering<br />
+            Food Truck Events<br />&amp; Catering<br />
             <span style={{ color: 'var(--red)' }}>Boston &amp; New England</span>
           </h1>
           <p style={{ color: 'rgba(251,245,232,0.6)', fontSize: '1rem', lineHeight: 1.8, maxWidth: 480, marginBottom: 36 }}>
@@ -65,7 +79,7 @@ export default async function HomePage() {
               href="/book"
               style={{ background: 'var(--red)', color: 'var(--cream)', padding: '14px 32px', fontFamily: 'var(--font-head)', fontSize: '0.82rem', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase' as const, textDecoration: 'none', display: 'inline-block' }}
             >
-              Get a Catering Quote
+              Book Your Event or Get a Catering Quote
             </Link>
             <Link
               href="/events"
@@ -261,7 +275,7 @@ export default async function HomePage() {
                   {cat.name}
                 </div>
                 <div style={{ color: 'var(--gold)', fontSize: '0.68rem', fontFamily: 'var(--font-head)', letterSpacing: '0.12em', textTransform: 'uppercase' as const }}>
-                  {cat.items.length} options
+                  {cat.name === 'Dog Bowls' ? '8 dogs, bowl style' : cat.name === 'Drinks' ? '5+ options' : `${cat.items.length} options`}
                 </div>
               </div>
             ))}

@@ -93,7 +93,7 @@ export default function WestboroughPage() {
     <>
       {/* HERO */}
       <section style={{ position: 'relative', minHeight: '72vh', display: 'flex', alignItems: 'flex-end', overflow: 'hidden' }}>
-        <Image src="/images/restaurant-front.jpg" alt="Trolley Dogs Kitchen & Grill at 72 East Main Street, Westborough" fill priority style={{ objectFit: 'cover' }} />
+        <Image src="/images/restaurant-front.jpg" alt="Trolley Dogs Kitchen & Grill at 72 East Main Street, Westborough" fill priority style={{ objectFit: 'cover', objectPosition: 'center 30%' }} />
         <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(28,15,8,0.92) 8%, rgba(28,15,8,0.25) 60%)' }} aria-hidden />
         <div className="relative z-10 max-w-[1280px] mx-auto w-full px-8 md:px-16 py-16">
           <div style={{ ...head, fontSize: '0.72rem', fontWeight: 500, letterSpacing: '0.25em', color: 'var(--gold)', marginBottom: 14 }}>
@@ -146,7 +146,7 @@ export default function WestboroughPage() {
                 controls
                 playsInline
                 preload="metadata"
-                style={{ width: '100%', display: 'block', border: '3px solid var(--dark)' }}
+                style={{ width: '100%', height: 'auto', aspectRatio: '16 / 9', objectFit: 'contain', background: '#000', display: 'block', border: '3px solid var(--dark)' }}
               />
               <p style={{ color: 'var(--gray)', fontSize: '0.85rem', marginTop: 10 }}>A quick look inside — 15 seconds.</p>
               <div className="grid grid-cols-2 gap-3" style={{ marginTop: 16 }}>

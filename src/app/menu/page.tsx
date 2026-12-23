@@ -19,7 +19,7 @@ export default function MenuPage() {
     <>
       <PageHero
         eyebrow="What We Serve"
-        title="Trolley Dogs Menu — Hot Dogs, Sides & More"
+        title="Food Truck Menu — Hot Dogs, Sides & More"
         subtitle="Large all-beef hot dogs on toasted sub rolls, specialty sides, fresh-squeezed lemonade, and more. All pricing is custom to your event."
       />
 

@@ -16,8 +16,8 @@ export const siteConfig = {
 }
 
 export const navLinks = [
-  { label: 'Westborough', href: '/westborough' },
-  { label: 'Menu', href: '/menu' },
+  { label: 'Westborough Restaurant', href: '/westborough' },
+  { label: 'Truck Menu', href: '/menu' },
   { label: 'Events', href: '/events' },
   { label: 'Gallery', href: '/gallery' },
   { label: 'About', href: '/about' },
@@ -74,10 +74,10 @@ export const menuCategories = [
     ],
   },
   {
-    name: 'The Dog Bowl',
-    description: 'Any Trolley Dog, a different way.',
+    name: 'Dog Bowls',
+    description: 'Every dog, bowl style — no bread.',
     items: [
-      { name: 'Dog Bowl', description: 'Any Trolley Dog, chopped and served on a bed of golden fries. Topped with your choice of fixings. Same price as the dog.' },
+      { name: 'Any Dog as a Bowl', description: 'Pick any of our eight Trolley Dogs: we skip the roll, cut the dog up over a bed of golden fries, and top it with that dog\'s own toppings. Same price as the dog.' },
     ],
   },
   {
@@ -100,8 +100,8 @@ export const menuCategories = [
     name: 'Drinks',
     description: 'Cold and refreshing.',
     items: [
-      { name: 'Hand Crafted Lemonade', description: 'Fresh-squeezed. Available as Raspberry Rickey, Sea Breeze, or One Happy Island specialty blend.' },
-      { name: 'Bottled Water', description: 'Iced cold.' },
+      { name: 'Fresh Squeezed Lemonade', description: 'Made fresh, plus four specialty blends: Raspberry Rickey, Happy Island, Sea Breeze, and Blue Lagoon.' },
+      { name: 'Bottled Water', description: 'Ice cold.' },
     ],
   },
 ]
