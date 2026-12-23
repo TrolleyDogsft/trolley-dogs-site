@@ -146,7 +146,7 @@ export default function WestboroughPage() {
                 controls
                 playsInline
                 preload="metadata"
-                style={{ width: '100%', height: 'auto', aspectRatio: '16 / 9', objectFit: 'contain', background: '#000', display: 'block', border: '3px solid var(--dark)' }}
+                style={{ width: '100%', maxWidth: 400, height: 'auto', aspectRatio: '9 / 16', objectFit: 'contain', background: '#000', display: 'block', margin: '0 auto', border: '3px solid var(--dark)' }}
               />
               <p style={{ color: 'var(--gray)', fontSize: '0.85rem', marginTop: 10 }}>A quick look inside — 15 seconds.</p>
               <div className="grid grid-cols-2 gap-3" style={{ marginTop: 16 }}>
