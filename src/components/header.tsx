@@ -3,10 +3,15 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { useState } from 'react'
+import { usePathname } from 'next/navigation'
 import { siteConfig, navLinks } from '@/content/site'
 
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false)
+  const pathname = usePathname()
+  const links = pathname === '/westborough'
+    ? navLinks.map((l) => l.href === '/menu' ? { label: 'Restaurant Menu', href: '/westborough#menu' } : l)
+    : navLinks
 
   return (
     <>
@@ -38,7 +43,7 @@ export function Header() {
 
         {/* Desktop nav */}
         <ul className="hidden md:flex list-none flex-1" style={{ height: '100%', margin: 0, padding: 0 }}>
-          {navLinks.map((link) => (
+          {links.map((link) => (
             <li key={link.href} style={{ height: '100%', listStyle: 'none' }}>
               <Link
                 href={link.href}
@@ -84,7 +89,7 @@ export function Header() {
           onClick={() => setMobileOpen(false)}
         >
           <ul style={{ listStyle: 'none', borderTop: '1px solid rgba(251,245,232,0.08)', padding: 0, margin: 0 }}>
-            {navLinks.map((link) => (
+            {links.map((link) => (
               <li key={link.href} style={{ borderBottom: '1px solid rgba(251,245,232,0.08)' }}>
                 <Link href={link.href} style={{ display: 'block', padding: '18px 0', fontFamily: 'var(--font-head)', fontSize: '1.4rem', fontWeight: 600, letterSpacing: '0.06em', textTransform: 'uppercase' as const, color: 'var(--cream)', textDecoration: 'none' }}>
                   {link.label}
