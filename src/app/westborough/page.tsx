@@ -184,7 +184,7 @@ export default function WestboroughPage() {
                 </li>
               ))}
               <a
-                href="https://www.google.com/maps/search/?api=1&query=Trolley+Dogs+72+East+Main+Street+Westborough+MA"
+                href="https://www.google.com/maps/dir/?api=1&destination=72+East+Main+Street+Westborough+MA+01581"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{ display: 'inline-block', background: 'var(--dark)', color: 'var(--cream)', padding: '13px 28px', ...head, fontSize: '0.82rem', fontWeight: 700, letterSpacing: '0.14em', textDecoration: 'none', marginTop: 6 }}
