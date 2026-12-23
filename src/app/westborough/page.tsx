@@ -138,6 +138,14 @@ export default function WestboroughPage() {
                 We open to the public in <strong style={{ color: 'var(--dark)' }}>early January 2027</strong>.
                 Hours and a restaurant phone number will be posted here as soon as they&rsquo;re set.
               </p>
+                          <div className="grid grid-cols-2 gap-3" style={{ marginTop: 16 }}>
+                <div style={{ position: 'relative', aspectRatio: '4/3' }}>
+                  <Image src="/images/restaurant-inside.jpg" alt="Open kitchen inside Trolley Dogs Westborough" fill sizes="(max-width: 768px) 50vw, 25vw" style={{ objectFit: 'cover' }} />
+                </div>
+                <div style={{ position: 'relative', aspectRatio: '4/3' }}>
+                  <Image src="/images/restaurant-fleet.jpg" alt="The five Trolley Dogs trucks parked behind the Westborough restaurant" fill sizes="(max-width: 768px) 50vw, 25vw" style={{ objectFit: 'cover' }} />
+                </div>
+              </div>
             </div>
             <div>
               <video
@@ -149,14 +157,6 @@ export default function WestboroughPage() {
                 style={{ width: '100%', maxWidth: 400, height: 'auto', aspectRatio: '9 / 16', objectFit: 'contain', background: '#000', display: 'block', margin: '0 auto', border: '3px solid var(--dark)' }}
               />
               <p style={{ color: 'var(--gray)', fontSize: '0.85rem', marginTop: 10 }}>A quick look inside — 15 seconds.</p>
-              <div className="grid grid-cols-2 gap-3" style={{ marginTop: 16 }}>
-                <div style={{ position: 'relative', aspectRatio: '4/3' }}>
-                  <Image src="/images/restaurant-inside.jpg" alt="Open kitchen inside Trolley Dogs Westborough" fill sizes="(max-width: 768px) 50vw, 25vw" style={{ objectFit: 'cover' }} />
-                </div>
-                <div style={{ position: 'relative', aspectRatio: '4/3' }}>
-                  <Image src="/images/restaurant-fleet.jpg" alt="The five Trolley Dogs trucks parked behind the Westborough restaurant" fill sizes="(max-width: 768px) 50vw, 25vw" style={{ objectFit: 'cover' }} />
-                </div>
-              </div>
             </div>
           </div>
         </div>
