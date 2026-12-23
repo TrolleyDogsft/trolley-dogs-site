@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: 'Trolley Dogs',
   tagline: "Book the trolley. Feed the crowd. Make the event memorable.",
-  description: "Northeast's largest food truck vendor. 5 trucks, thousands of events per year. All-beef hot dogs, catering, and public appearances across Greater Boston and New England since 1999.",
+  description: "Northeast's largest food truck vendor. 4 trucks, thousands of events per year. All-beef hot dogs, catering, and public appearances across Greater Boston and New England since 1999.",
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://trolleydogsft.com',
   phone: process.env.NEXT_PUBLIC_BUSINESS_PHONE || '781-888-2930',
   email: process.env.NEXT_PUBLIC_BUSINESS_EMAIL || 'hello@trolleydogsft.com',
@@ -16,8 +16,7 @@ export const siteConfig = {
 }
 
 export const navLinks = [
-  { label: 'Westborough Restaurant', href: '/westborough' },
-  { label: 'Truck Menu', href: '/menu' },
+  { label: 'Menu', href: '/menu' },
   { label: 'Events', href: '/events' },
   { label: 'Gallery', href: '/gallery' },
   { label: 'About', href: '/about' },
@@ -26,7 +25,7 @@ export const navLinks = [
 
 export const stats = [
   { value: '1999', label: 'Est.' },
-  { value: '5', label: 'Trucks' },
+  { value: '4', label: 'Trucks' },
   { value: '1,000s', label: 'Events Per Year' },
   { value: '#1', label: 'Northeast Food Truck Vendor' },
 ]
@@ -74,10 +73,10 @@ export const menuCategories = [
     ],
   },
   {
-    name: 'Dog Bowls',
-    description: 'Every dog, bowl style — no bread.',
+    name: 'The Dog Bowl',
+    description: 'Any Trolley Dog, a different way.',
     items: [
-      { name: 'Any Dog as a Bowl', description: 'Pick any of our eight Trolley Dogs: we skip the roll, cut the dog up over a bed of golden fries, and top it with that dog\'s own toppings. Same price as the dog.' },
+      { name: 'Dog Bowl', description: 'Any Trolley Dog, chopped and served on a bed of golden fries. Topped with your choice of fixings. Same price as the dog.' },
     ],
   },
   {
@@ -100,8 +99,8 @@ export const menuCategories = [
     name: 'Drinks',
     description: 'Cold and refreshing.',
     items: [
-      { name: 'Fresh Squeezed Lemonade', description: 'Made fresh, plus four specialty blends: Raspberry Rickey, Happy Island, Sea Breeze, and Blue Lagoon.' },
-      { name: 'Bottled Water', description: 'Ice cold.' },
+      { name: 'Hand Crafted Lemonade', description: 'Fresh-squeezed. Available as Raspberry Rickey, Sea Breeze, or One Happy Island specialty blend.' },
+      { name: 'Bottled Water', description: 'Iced cold.' },
     ],
   },
 ]
@@ -148,7 +147,7 @@ export const bookingEventTypes = [
 export const seo = {
   home: {
     title: "Trolley Dogs | Food Truck Catering — Boston & New England",
-    description: "Northeast's largest food truck vendor. All-beef hot dogs, full catering service, public events. 5 trucks, 1,000s of events since 1999. Book for your next event.",
+    description: "Northeast's largest food truck vendor. All-beef hot dogs, full catering service, public events. 4 trucks, 1,000s of events since 1999. Book for your next event.",
   },
   menu: {
     title: "Hot Dog Menu | Trolley Dogs Food Truck Catering Boston",
@@ -160,7 +159,7 @@ export const seo = {
   },
   about: {
     title: "About Trolley Dogs | Since 1999, Northeast's #1 Food Truck",
-    description: "Started in 1999 with a refurbished horse-drawn trolley replica. Now the northeast's largest food truck vendor with 5 trucks and thousands of events per year.",
+    description: "Started in 1999 with a refurbished horse-drawn trolley replica. Now the northeast's largest food truck vendor with 4 trucks and thousands of events per year.",
   },
   book: {
     title: "Book Trolley Dogs | Food Truck Catering Boston & New England",
@@ -169,10 +168,6 @@ export const seo = {
   gallery: {
     title: "Gallery | Trolley Dogs Events & Food Truck Photos",
     description: "Photos of Trolley Dogs food trucks, events, and catering setups across Greater Boston and New England. 25+ years of events — see the trolley in action.",
-  },
-  westborough: {
-    title: "Trolley Dogs Kitchen & Grill | Westborough, MA Restaurant",
-    description: "Now in Westborough: Trolley Dogs Kitchen & Grill at 72 East Main Street, Westborough, MA. Specialty Trolley Dogs, subs, sandwiches, fries and hand crafted beverages. Opening to the public early January 2027.",
   },
   contact: {
     title: "Contact Trolley Dogs | Greater Boston Food Truck Catering",

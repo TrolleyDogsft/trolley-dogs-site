@@ -41,7 +41,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="The Story"
         title="Northeast's #1 Food Truck Vendor"
-        subtitle="Started in 1999. Five trucks. Thousands of events. Still the same all-beef hot dogs."
+        subtitle="Started in 1999. Four trucks. Thousands of events. Still the same all-beef hot dogs."
       />
 
       {/* Origin Story */}

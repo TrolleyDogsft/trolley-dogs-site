@@ -82,7 +82,7 @@ export default function GalleryPage() {
               Bring the Trolley to Your Event
             </h3>
             <p style={{ color: 'rgba(251,245,232,0.5)', fontSize: '0.88rem', marginBottom: 32 }}>
-              5 trucks available across Greater Boston and New England. Every event is custom.
+              4 trucks available across Greater Boston and New England. Every event is custom.
             </p>
             <Link
               href="/book"

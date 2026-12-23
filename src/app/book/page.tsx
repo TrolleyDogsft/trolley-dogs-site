@@ -55,7 +55,7 @@ export default function BookPage() {
               <ul className="space-y-3">
                 {[
                   "Northeast's largest food truck vendor",
-                  "5 trucks available — we scale to your event",
+                  "4 trucks available — we scale to your event",
                   "25+ years of experience",
                   "Film & TV, corporate, private, and public events",
                   "Groups of 25 to 5,000+",

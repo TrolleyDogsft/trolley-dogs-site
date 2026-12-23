@@ -35,20 +35,6 @@ export default async function HomePage() {
           aria-hidden
         />
         <div className="relative z-10 max-w-[1280px] mx-auto w-full px-8 md:px-16 py-20">
-          <div style={{ background: 'rgba(28,15,8,0.82)', border: '2px solid var(--gold)', padding: '18px 22px', maxWidth: 620, marginBottom: 36 }}>
-            <div style={{ fontFamily: 'var(--font-head)', fontSize: '0.68rem', fontWeight: 700, letterSpacing: '0.25em', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 6 }}>
-              Our First Brick &amp; Mortar
-            </div>
-            <div style={{ fontFamily: 'var(--font-head)', fontSize: 'clamp(1.4rem, 3vw, 2rem)', fontWeight: 700, textTransform: 'uppercase', color: 'var(--cream)', lineHeight: 1.15 }}>
-              Now in <span style={{ whiteSpace: 'nowrap' }}>Westborough</span> — Opening January 2027
-            </div>
-            <p style={{ color: 'rgba(251,245,232,0.8)', fontSize: '0.95rem', marginTop: 8, marginBottom: 14 }}>
-              Trolley Dogs Kitchen &amp; Grill · 72 East Main Street, Westborough
-            </p>
-            <Link href="/westborough" style={{ background: 'var(--red)', color: 'var(--cream)', padding: '11px 24px', fontFamily: 'var(--font-head)', fontSize: '0.8rem', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', textDecoration: 'none', display: 'inline-block' }}>
-              Visit the Restaurant
-            </Link>
-          </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 20 }}>
             <span style={{ width: 32, height: 2, background: 'var(--red)', display: 'inline-block', flexShrink: 0 }} />
             <span style={{ fontFamily: 'var(--font-head)', fontSize: '0.7rem', fontWeight: 500, letterSpacing: '0.25em', textTransform: 'uppercase' as const, color: 'var(--gold)' }}>
@@ -67,11 +53,11 @@ export default async function HomePage() {
               textTransform: 'uppercase' as const,
             }}
           >
-            Food Truck Events<br />&amp; Catering<br />
+            Food Truck Catering<br />
             <span style={{ color: 'var(--red)' }}>Boston &amp; New England</span>
           </h1>
           <p style={{ color: 'rgba(251,245,232,0.6)', fontSize: '1rem', lineHeight: 1.8, maxWidth: 480, marginBottom: 36 }}>
-            The largest food truck catering vendor in the Northeast. Five trucks, thousands of events,
+            The largest food truck catering vendor in the Northeast. Four trucks, thousands of events,
             and over 25 years of making every occasion unforgettable.
           </p>
           <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap' as const, alignItems: 'center' }}>
@@ -79,7 +65,7 @@ export default async function HomePage() {
               href="/book"
               style={{ background: 'var(--red)', color: 'var(--cream)', padding: '14px 32px', fontFamily: 'var(--font-head)', fontSize: '0.82rem', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase' as const, textDecoration: 'none', display: 'inline-block' }}
             >
-              Book Your Event or Get a Catering Quote
+              Get a Catering Quote
             </Link>
             <Link
               href="/events"
@@ -121,27 +107,6 @@ export default async function HomePage() {
         </div>
       </div>
 
-
-      {/* WESTBOROUGH ANNOUNCEMENT */}
-      <section style={{ background: 'var(--dark)', borderBottom: '3px solid var(--gold)', padding: '36px 24px' }}>
-        <div className="max-w-[1280px] mx-auto" style={{ display: 'flex', flexWrap: 'wrap', gap: 20, alignItems: 'center', justifyContent: 'space-between' }}>
-          <div>
-            <div style={{ fontFamily: 'var(--font-head)', fontSize: '0.68rem', fontWeight: 500, letterSpacing: '0.25em', textTransform: 'uppercase' as const, color: 'var(--gold)', marginBottom: 8 }}>
-              Our First Brick &amp; Mortar
-            </div>
-            <div style={{ fontFamily: 'var(--font-head)', fontSize: 'clamp(1.5rem, 3vw, 2.2rem)', fontWeight: 700, textTransform: 'uppercase' as const, color: 'var(--cream)', lineHeight: 1.1 }}>
-              Now in <span style={{ whiteSpace: 'nowrap' }}>Westborough</span> — Opening Early January 2027
-            </div>
-            <p style={{ color: 'rgba(251,245,232,0.65)', marginTop: 8, fontSize: '0.95rem' }}>
-              Trolley Dogs Kitchen &amp; Grill, 72 East Main Street. The trucks live here now — and soon, so can lunch.
-            </p>
-          </div>
-          <Link href="/westborough" style={{ background: 'var(--red)', color: 'var(--cream)', padding: '14px 32px', fontFamily: 'var(--font-head)', fontSize: '0.82rem', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase' as const, textDecoration: 'none', display: 'inline-block' }}>
-            Visit the Restaurant
-          </Link>
-        </div>
-      </section>
-
       {/* FEATURE PHOTO CARDS */}
       <section style={{ background: 'var(--cream2)', padding: '80px 40px' }}>
         <div className="max-w-[1280px] mx-auto">
@@ -156,7 +121,7 @@ export default async function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {[
               { src: '/images/td-hot-dog.jpg', tag: 'Signature', title: 'All-Beef Hot Dogs', alt: 'Trolley Dogs signature all-beef hot dog' },
-              { src: '/images/new-truck.jpg', tag: 'The Fleet', title: '5 Trucks Ready to Roll', alt: 'Trolley Dogs food truck at an outdoor event' },
+              { src: '/images/new-truck.jpg', tag: 'The Fleet', title: '4 Trucks Ready to Roll', alt: 'Trolley Dogs food truck at an outdoor event' },
               { src: '/images/event-2023.jpg', tag: 'Events', title: 'Thousands Served', alt: 'Trolley Dogs serving a large crowd at an event' },
             ].map((card) => (
               <div key={card.src} style={{ position: 'relative', overflow: 'hidden', aspectRatio: '4/3' as unknown as string }}>
@@ -206,7 +171,7 @@ export default async function HomePage() {
             and a commitment to serving the best all-beef hot dogs in Boston.
           </p>
           <p style={{ color: 'rgba(251,245,232,0.58)', fontSize: '0.9rem', lineHeight: 1.8, marginBottom: 32 }}>
-            Twenty-five years later, we&rsquo;re the northeast&rsquo;s largest food truck vendor — five trucks,
+            Twenty-five years later, we&rsquo;re the northeast&rsquo;s largest food truck vendor — four trucks,
             a rotating menu of signature dogs, sides, and drinks, and clients ranging from FX TV productions
             to the Worcester Palladium.
           </p>
@@ -275,7 +240,7 @@ export default async function HomePage() {
                   {cat.name}
                 </div>
                 <div style={{ color: 'var(--gold)', fontSize: '0.68rem', fontFamily: 'var(--font-head)', letterSpacing: '0.12em', textTransform: 'uppercase' as const }}>
-                  {cat.name === 'Dog Bowls' ? '8 dogs, bowl style' : cat.name === 'Drinks' ? '5+ options' : `${cat.items.length} options`}
+                  {cat.items.length} options
                 </div>
               </div>
             ))}
