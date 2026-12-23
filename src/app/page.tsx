@@ -122,25 +122,6 @@ export default async function HomePage() {
       </div>
 
 
-      {/* WESTBOROUGH ANNOUNCEMENT */}
-      <section style={{ background: 'var(--dark)', borderBottom: '3px solid var(--gold)', padding: '36px 24px' }}>
-        <div className="max-w-[1280px] mx-auto" style={{ display: 'flex', flexWrap: 'wrap', gap: 20, alignItems: 'center', justifyContent: 'space-between' }}>
-          <div>
-            <div style={{ fontFamily: 'var(--font-head)', fontSize: '0.68rem', fontWeight: 500, letterSpacing: '0.25em', textTransform: 'uppercase' as const, color: 'var(--gold)', marginBottom: 8 }}>
-              Our First Brick &amp; Mortar
-            </div>
-            <div style={{ fontFamily: 'var(--font-head)', fontSize: 'clamp(1.5rem, 3vw, 2.2rem)', fontWeight: 700, textTransform: 'uppercase' as const, color: 'var(--cream)', lineHeight: 1.1 }}>
-              Now in <span style={{ whiteSpace: 'nowrap' }}>Westborough</span> — Opening Early January 2027
-            </div>
-            <p style={{ color: 'rgba(251,245,232,0.65)', marginTop: 8, fontSize: '0.95rem' }}>
-              Trolley Dogs Kitchen &amp; Grill, 72 East Main Street. The trucks live here now — and soon, so can lunch.
-            </p>
-          </div>
-          <Link href="/westborough" style={{ background: 'var(--red)', color: 'var(--cream)', padding: '14px 32px', fontFamily: 'var(--font-head)', fontSize: '0.82rem', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase' as const, textDecoration: 'none', display: 'inline-block' }}>
-            Visit the Restaurant
-          </Link>
-        </div>
-      </section>
 
       {/* FEATURE PHOTO CARDS */}
       <section style={{ background: 'var(--cream2)', padding: '80px 40px' }}>
