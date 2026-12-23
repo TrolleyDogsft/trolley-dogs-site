@@ -215,6 +215,9 @@ export default function WestboroughPage() {
               <p style={{ ...head, fontWeight: 700, color: 'var(--dark)', marginTop: 16, fontSize: '1rem' }}>
                 Any Specialty Trolley Dog $10 · Original $8
               </p>
+              <p style={{ color: 'var(--gray)', fontSize: '0.95rem', marginTop: 10, lineHeight: 1.6 }}>
+                <strong style={{ color: 'var(--dark)' }}>Dog Bowl:</strong> Make any specialty dog into a Dog Bowl — we replace the roll with fries, cut up the dog, and add the toppings. No extra charge.
+              </p>
 
               <h3 style={{ ...head, fontSize: '1.35rem', fontWeight: 700, color: 'var(--red)', marginTop: 40 }}>Fries</h3>
               <div style={{ marginTop: 10 }}>
