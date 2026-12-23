@@ -17,7 +17,7 @@ export const siteConfig = {
 
 export const navLinks = [
   { label: 'Westborough Restaurant', href: '/westborough' },
-  { label: 'Truck Menu', href: '/menu' },
+  { label: 'Food Truck Menu', href: '/menu' },
   { label: 'Events', href: '/events' },
   { label: 'Gallery', href: '/gallery' },
   { label: 'About', href: '/about' },
